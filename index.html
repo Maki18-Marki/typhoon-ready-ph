@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Typhoon Ready PH</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#eef3f9;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#0b3d91;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+font-size:38px;
+}
+
+nav{
+background:#082b63;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+.alert{
+background:#ff4d4d;
+color:white;
+text-align:center;
+padding:10px;
+font-weight:bold;
+}
+
+.hero{
+height:420px;
+background:url("https://upload.wikimedia.org/wikipedia/commons/6/6f/Typhoon_Mangkhut_2018.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.hero h2{
+font-size:40px;
+background:rgba(0,0,0,0.5);
+padding:20px;
+border-radius:10px;
+}
+
+section{
+max-width:1100px;
+margin:auto;
+padding:50px 20px;
+}
+
+h2{
+color:#0b3d91;
+margin-bottom:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#0b3d91;
+}
+
+ul{
+padding-left:20px;
+}
+
+.map iframe{
+width:100%;
+height:450px;
+border:none;
+border-radius:10px;
+}
+
+.evac{
+background:#dfe9f7;
+padding:40px;
+border-radius:10px;
+}
+
+footer{
+background:#0b3d91;
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+.hotline{
+font-size:18px;
+margin:8px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌪 Typhoon Ready PH</h1>
+<p>Disaster Preparedness and Safety Information</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#prepare">Preparedness</a>
+<a href="#gobag">Go Bag</a>
+<a href="#map">Typhoon Map</a>
+<a href="#evacuation">Evacuation</a>
+<a href="#hotlines">Hotlines</a>
+</nav>
+
+<div class="alert">
+⚠ Weather Alert: Always monitor official updates for typhoon warnings.
+</div>
+
+<div class="hero">
+<h2>Be Prepared Before The Storm Arrives</h2>
+</div>
+
+<section id="about">
+
+<h2>What is a Typhoon?</h2>
+
+<p>
+A typhoon is a strong tropical storm that forms over warm ocean waters.
+It can bring strong winds, heavy rain, flooding, and landslides.
+</p>
+
+<p>
+Countries in the Pacific region such as the Philippines experience typhoons
+frequently because of warm ocean temperatures and tropical climate.
+</p>
+
+<p>
+Typhoons commonly occur between June and November during the rainy season.
+Understanding them helps communities stay safe and prepared.
+</p>
+
+</section>
+
+<section id="prepare">
+
+<h2>What To Do Before, During, and After a Typhoon</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Before</h3>
+<ul>
+<li>Prepare an emergency go bag</li>
+<li>Monitor weather updates</li>
+<li>Secure windows and roof</li>
+<li>Charge phones and power banks</li>
+<li>Know evacuation routes</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>During</h3>
+<ul>
+<li>Stay indoors</li>
+<li>Listen to news updates</li>
+<li>Avoid flooded areas</li>
+<li>Follow evacuation orders</li>
+<li>Keep emergency supplies ready</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>After</h3>
+<ul>
+<li>Check for damages</li>
+<li>Avoid floodwater</li>
+<li>Watch for fallen wires</li>
+<li>Wait for official announcements</li>
+<li>Help community recovery</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section id="gobag">
+
+<h2>Emergency Go Bag Checklist</h2>
+
+<div class="card">
+
+<ul>
+<li>Water (at least 3 days supply)</li>
+<li>Ready-to-eat food</li>
+<li>Flashlight</li>
+<li>Extra batteries</li>
+<li>First aid kit</li>
+<li>Face masks</li>
+<li>Portable radio</li>
+<li>Power bank</li>
+<li>Extra clothes</li>
+<li>Blanket</li>
+<li>Important documents</li>
+<li>Whistle for emergencies</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="map" class="map">
+
+<h2>Live Typhoon Tracking Map</h2>
+
+<p>Track the movement of storms in real time.</p>
+
+<iframe src="https://embed.windy.com/embed2.html?lat=14.6&lon=121&zoom=5&overlay=wind"></iframe>
+
+</section>
+
+<section id="evacuation" class="evac">
+
+<h2>Evacuation Centers</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Public Schools</h3>
+<p>Many schools are used as evacuation centers during typhoons.</p>
+</div>
+
+<div class="card">
+<h3>Barangay Halls</h3>
+<p>Local government units provide temporary shelter and assistance.</p>
+</div>
+
+<div class="card">
+<h3>Community Centers</h3>
+<p>Covered courts and community centers are used during disasters.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer id="hotlines">
+
+<h2>Emergency Hotlines</h2>
+
+<p class="hotline">📞 National Emergency Hotline: 911</p>
+<p class="hotline">📞 NDRRMC: 8911-1406</p>
+<p class="hotline">📞 Philippine Red Cross: 143</p>
+<p class="hotline">📞 PAGASA Weather Updates: 8929-1234</p>
+
+<p>Stay safe. Stay prepared.</p>
+
+</footer>
+
+</body>
+  </html>
